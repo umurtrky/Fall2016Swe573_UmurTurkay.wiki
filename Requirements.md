@@ -4,11 +4,12 @@ Health Tracker is an application to track food consumption and activities. Based
 
 ##1.2	Core System Functionalities
 •	The user must be able to provide profile information, such as:
-_ Date of birth
-_ Gender
-_ Height
-_ Weight
-_ Notes: Goals, desired weight, nutrition, etc.
+
+* Date of birth
+* Gender
+* Height
+* Weight
+* Notes: Goals, desired weight, nutrition, etc.
 
 •	User must be able to update weight as they lose or gain weight. The various updates must be kept as a history. Other fields can be modified.
 
@@ -26,7 +27,7 @@ BMI = Mass(kg)/Height(m)^2
 
 •	The system must also keep a list of foods that a person has had before (My Foods). The user must be able to search and browse these items and see their details.
 
-•	Finally the system must show the trend of nutritional and energy output for a given interval.
+•	The system must show the trend of nutritional and energy output for a given interval.
 
 ##1.3	Definitions, Acronyms, and Abbreviations
 
