@@ -1,1 +1,1 @@
-You can find project plan here: [Plan](https://github.com/umurtrky/Fall2016Swe573_UmurTurkay/blob/master/Project%20Plan/Health%20Tracker%20Project%20Plan.pdf)
+You can find project plan here: [Plan](https://github.com/umurtrky/Fall2016Swe573_UmurTurkay/blob/master/Project%20Plan/Health%20Tracker%20Project%20Plan-v2.pdf)
