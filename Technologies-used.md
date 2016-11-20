@@ -1,8 +1,8 @@
 Following technologies will be used. If anything changes, it will be stated here.
 * Spring 4.3.4.RELEASE
-* Hibernate Core 5.2.4.Final
+* Hibernate Core 4.3.6.Final
 * validation-api 1.1.0.Final
-* hibernate-validator 5.3.2.Final
+* hibernate-validator 5.1.3.Final
 * MySQL Server 5.7
 * Maven 3
 * JDK 1.8
